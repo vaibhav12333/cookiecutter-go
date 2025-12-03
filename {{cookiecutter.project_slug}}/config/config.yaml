@@ -1,0 +1,10 @@
+app:
+  name: "{{cookiecutter.project_name}}"
+  port: ":8080"
+  env: "dev"
+db:
+  host: "mysql"
+  port: 3306
+  user: "root"
+  password: "password"
+  name: "sample_db"

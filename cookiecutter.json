@@ -1,0 +1,9 @@
+{
+  "project_name": "Example Microservice",
+  "project_slug": "example_service",
+  "repo_url": "github.com/username/example-service",
+  "description": "Production-grade Golang microservice",
+  "author_name": "Your Name",
+  "go_version": "1.22",
+  "db_driver": "mysql"
+}
